@@ -1,0 +1,9 @@
+supplier_id,supplier_name,contact_name,email,phone,city,country
+SUP001,NAPA Auto Parts Ltd,Contact 1,sales1@supplier1.com,+254-795822412,Kisumu,Kenya
+SUP002,AutoZone Wholesale,Contact 2,sales2@supplier2.com,+254-724942603,Nakuru,Kenya
+SUP003,Bosch Distribution EA,Contact 3,sales3@supplier3.com,+254-713356886,Nairobi,Kenya
+SUP004,Denso Kenya Supply,Contact 4,sales4@supplier4.com,+254-746913810,Mombasa,Kenya
+SUP005,Delphi Parts Co,Contact 5,sales5@supplier5.com,+254-742868828,Nairobi,Kenya
+SUP006,ACDelco Distributors,Contact 6,sales6@supplier6.com,+254-739958838,Nairobi,Kenya
+SUP007,Gates Industrial Supply,Contact 7,sales7@supplier7.com,+254-728728463,Kisumu,Kenya
+SUP008,Motorcraft Direct,Contact 8,sales8@supplier8.com,+254-723756669,Nairobi,Kenya
